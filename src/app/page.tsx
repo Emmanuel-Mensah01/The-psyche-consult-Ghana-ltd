@@ -6,6 +6,7 @@ import MottoVisionMission from '@/components/MottoVisionMission';
 import CoreValues from '@/components/CoreValues';
 import MarqueeStrip from '@/components/MarqueeStrip';
 import UniversityMarquee from '@/components/UniversityMarquee';
+import WhyChooseUs from '@/components/WhyChooseUs';
 import Reveal from '@/components/Reveal';
 import LeadCaptureSection from '@/components/LeadCaptureSection';
 import ServicesSection from '@/components/ServicesSection';
@@ -40,6 +41,7 @@ export default function HomePage() {
       <Reveal><LeadCaptureSection /></Reveal>
       <Reveal><ServicesSection /></Reveal>
       <Reveal><HowItWorksSection /></Reveal>
+      <Reveal><WhyChooseUs /></Reveal>
       <Reveal><CountriesSection /></Reveal>
       <CEOTravelsSection preview />
       <Reveal><ContentUpdatesSection /></Reveal>

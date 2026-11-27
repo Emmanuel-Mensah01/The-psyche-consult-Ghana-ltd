@@ -1,5 +1,6 @@
 import React from 'react';
 import Icon from '@/components/Icon';
+import { PHONES } from '@/lib/phones';
 
 const link = 'text-indigo-200/80 hover:text-white transition-colors';
 
@@ -19,9 +20,9 @@ export default function Footer() {
               Book a Free Consultation
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
             </a>
-            <a href="tel:+233547371731" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 px-7 py-4 font-semibold text-white transition-colors hover:bg-white/10">
+            <a href={`tel:${PHONES[0].tel}`} className="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 px-7 py-4 font-semibold text-white transition-colors hover:bg-white/10">
               <Icon name="phone" className="h-4 w-4" />
-              0547 371 731
+              {PHONES[0].local}
             </a>
           </div>
         </div>
@@ -79,9 +80,10 @@ export default function Footer() {
               </li>
               <li className="flex gap-3">
                 <Icon name="phone" className="mt-0.5 h-5 w-5 flex-shrink-0 text-gold-300" />
-                <span>
-                  <a className={link} href="tel:+233547371731">+233 54 737 1731</a><br />
-                  <a className={link} href="tel:+233552721414">+233 55 272 1414</a>
+                <span className="space-y-1">
+                  {PHONES.map((p) => (
+                    <a key={p.tel} className={`block ${link}`} href={`tel:${p.tel}`}>{p.display}</a>
+                  ))}
                 </span>
               </li>
               <li className="flex gap-3">

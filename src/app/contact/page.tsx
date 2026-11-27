@@ -4,11 +4,12 @@ import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import ContactSection from '@/components/ContactSection';
 import { pageMeta } from '@/lib/seo';
+import { PHONES } from '@/lib/phones';
 
 export const metadata = pageMeta({
   title: 'Contact Us: Call, WhatsApp or Visit Our Accra & Kumasi Offices',
   description:
-    'Get in touch with The Psyche Consult Ghana Ltd. Call 0547 371 731 or 0552 721 414, send a message, or visit our offices in Accra (Lapaz, Tabora) and Kumasi (Tanoso).',
+    'Get in touch with The Psyche Consult Ghana Ltd. Call 0547 371 731, 0552 721 414, 0503 234 148 or 0546 499 800, send a message, or visit our offices in Accra (Lapaz, Tabora) and Kumasi (Tanoso).',
   path: '/contact',
   keywords: ['contact The Psyche Consult Ghana', 'study abroad consultants Accra contact', 'education consultancy Kumasi contact'],
 });
@@ -26,11 +27,8 @@ export default function ContactPage() {
             Call us, message us on WhatsApp or visit one of our offices in Accra and Kumasi. Our counselors will get back to you quickly.
           </p>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
-            <a href="tel:+233547371731" className="rounded-full bg-gold-400 px-7 py-3.5 font-bold text-indigo-900 hover:bg-gold-300 transition-colors">
-              Call 0547 371 731
-            </a>
-            <a href="tel:+233552721414" className="rounded-full bg-gold-400 px-7 py-3.5 font-bold text-indigo-900 hover:bg-gold-300 transition-colors">
-              Call 0552 721 414
+            <a href={`tel:${PHONES[0].tel}`} className="rounded-full bg-gold-400 px-7 py-3.5 font-bold text-indigo-900 hover:bg-gold-300 transition-colors">
+              Call {PHONES[0].local}
             </a>
             <a
               href="https://wa.me/233273664058?text=Hello%2C%20I%20need%20help%20with%20studying%20abroad"
@@ -41,6 +39,11 @@ export default function ContactPage() {
               WhatsApp Us
             </a>
           </div>
+          <p className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-indigo-100">
+            {PHONES.map((p) => (
+              <a key={p.tel} href={`tel:${p.tel}`} className="font-semibold hover:text-white transition-colors">{p.local}</a>
+            ))}
+          </p>
         </div>
       </header>
 
