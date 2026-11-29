@@ -4,7 +4,7 @@ import Icon from '@/components/Icon';
 const reasons = [
   {
     title: 'Proven Reputation for Excellence',
-    text: 'Psyche Consult Ghana Limited is recognized for delivering professional, reliable, and client-focused consulting services, earning the trust of individuals and organizations across various sectors.',
+    text: 'The Psyche Consult Ghana Limited is recognized for delivering professional, reliable, and client-focused consulting services, earning the trust of individuals and organizations across various sectors.',
     icon: 'sparkles',
   },
   {
@@ -14,7 +14,7 @@ const reasons = [
   },
   {
     title: 'Personalized Client Solutions',
-    text: "Psyche Consult Ghana Limited adopts a tailored approach to service delivery, carefully assessing each client's unique needs and providing customized solutions that align with their goals and aspirations.",
+    text: "The Psyche Consult Ghana Limited adopts a tailored approach to service delivery, carefully assessing each client's unique needs and providing customized solutions that align with their goals and aspirations.",
     icon: 'target',
   },
   {
@@ -39,7 +39,7 @@ const reasons = [
   },
   {
     title: 'Long-Term Partnership Approach',
-    text: 'Psyche Consult Ghana Limited values lasting relationships and continues to provide ongoing support beyond the initial consultation, helping clients achieve sustainable success.',
+    text: 'The Psyche Consult Ghana Limited values lasting relationships and continues to provide ongoing support beyond the initial consultation, helping clients achieve sustainable success.',
     icon: 'calendar',
   },
   {
@@ -59,7 +59,7 @@ export default function WhyChooseUs() {
     <section id="why-choose-us" className="py-24 bg-gray-50" aria-labelledby="why-heading">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 id="why-heading" className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Why Choose Psyche Consult Ghana Limited</h2>
+          <h2 id="why-heading" className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Why Choose The Psyche Consult Ghana Limited</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">Professional, reliable and client-focused guidance, from your first consultation to lasting success.</p>
         </div>
 

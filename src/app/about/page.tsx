@@ -91,7 +91,7 @@ const team = [
     color: 'from-emerald-500 to-teal-600',
   },
   {
-    name: 'Kunadu Ama Augustina',
+    name: 'Konadu Ama Augustina',
     role: 'Senior Marketing Officer',
     bio: 'Leads our outreach and brand, connecting students and families with study abroad opportunities.',
     color: 'from-amber-500 to-orange-500',
